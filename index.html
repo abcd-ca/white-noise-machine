@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>White Noise Machine — ad-free pink &amp; brown noise</title>
+<meta name="description" content="A no-nonsense white noise machine. Pink and brown noise with a gentle sleep timer. No ads, no accounts, no tracking. Free on iOS and Android.">
+<meta property="og:title" content="White Noise Machine">
+<meta property="og:description" content="Pink &amp; brown noise with a sleep timer. No ads, no tracking, nothing else.">
+<meta property="og:type" content="website">
+<meta property="og:image" content="./app-icon.png">
+<link rel="icon" type="image/png" href="./app-icon.png">
+<style>
+  :root { --bg:#0e1020; --bg2:#171a33; --fg:#e7e9f5; --muted:#a3a7c4; --accent:#8a7bff; }
+  * { box-sizing:border-box; }
+  body { margin:0; font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Helvetica,Arial,sans-serif;
+         background:radial-gradient(1100px 520px at 50% -8%, #2a2e55 0%, transparent 60%), var(--bg);
+         color:var(--fg); line-height:1.6; -webkit-font-smoothing:antialiased; }
+  .wrap { max-width:760px; margin:0 auto; padding:0 24px; }
+  header { text-align:center; padding:80px 0 48px; }
+  .icon { width:96px; height:96px; border-radius:22px; display:block; margin:0 auto;
+          box-shadow:0 12px 40px rgba(124,108,240,.35); }
+  h1 { font-size:40px; margin:24px 0 8px; letter-spacing:-.02em; }
+  .tag { color:var(--muted); font-size:20px; margin:0 0 32px; }
+  .badges { display:flex; gap:14px; justify-content:center; flex-wrap:wrap; }
+  .badge { display:inline-block; padding:13px 22px; border-radius:12px; text-decoration:none; font-weight:600;
+           background:var(--bg2); color:var(--fg); border:1px solid #2c3056; transition:transform .12s ease, border-color .12s; }
+  .badge:hover { transform:translateY(-2px); border-color:var(--accent); }
+  .badge small { display:block; font-weight:400; color:var(--muted); font-size:12px; }
+  section { padding:40px 0; border-top:1px solid #20244a; }
+  h2 { font-size:24px; letter-spacing:-.01em; }
+  ul { padding-left:20px; } li { margin:8px 0; } li strong { color:#fff; }
+  .grid { display:grid; grid-template-columns:1fr 1fr; gap:14px; margin-top:20px; }
+  .card { background:var(--bg2); border:1px solid #20244a; border-radius:14px; padding:18px 20px; }
+  .card h3 { margin:0 0 6px; font-size:16px; } .card p { margin:0; color:var(--muted); font-size:14px; }
+  footer { text-align:center; color:var(--muted); font-size:14px; padding:48px 0 64px; }
+  footer a { color:var(--accent); }
+  @media (max-width:560px){ h1{font-size:32px} .tag{font-size:18px} .grid{grid-template-columns:1fr} }
+</style>
+</head>
+<body>
+<div class="wrap">
+  <header>
+    <img class="icon" src="./app-icon.png" alt="White Noise Machine app icon" width="96" height="96">
+    <h1>White Noise Machine</h1>
+    <p class="tag">Pink &amp; brown noise. A gentle sleep timer. Nothing else.</p>
+    <div class="badges">
+      <a class="badge" href="https://play.google.com/store/apps/details?id=ca.abcd.whitenoisemachine">
+        Get it on Google Play <small>Available now</small>
+      </a>
+      <a class="badge" href="#" aria-disabled="true">
+        Download on the App Store <small>Coming soon</small>
+      </a>
+    </div>
+  </header>
+
+  <section>
+    <h2>One screen. Two sounds. A timer that knows how to let go.</h2>
+    <p>Pick a sound, hit play, and drift off. The sleep timer fades out gradually over the
+       last 30 seconds, so you wake up to silence — never to a sudden cutoff.</p>
+    <div class="grid">
+      <div class="card"><h3>Light noise</h3><p>Soft, airy pink noise — like steady rain. The texture sleep researchers prefer.</p></div>
+      <div class="card"><h3>Dark noise</h3><p>Deep, low brown noise — like a distant waterfall. Masks voices, traffic, and snoring.</p></div>
+      <div class="card"><h3>Sleep timer</h3><p>5, 10, 15, 30, or 60 minutes, with a smooth fade-out at the end.</p></div>
+      <div class="card"><h3>Background playback</h3><p>Keeps going with the screen off, locked, or while you switch apps.</p></div>
+    </div>
+  </section>
+
+  <section>
+    <h2>What it doesn't do</h2>
+    <ul>
+      <li><strong>No ads.</strong></li>
+      <li><strong>No accounts.</strong> No sign-up.</li>
+      <li><strong>No tracking. No analytics.</strong> It collects nothing and contacts no server.</li>
+      <li><strong>No upsells</strong>, in-app purchases, or "premium" tier.</li>
+      <li><strong>No notifications</strong> begging for your attention.</li>
+    </ul>
+  </section>
+
+  <footer>
+    Free on iOS and Android · <a href="./privacy.html">Privacy Policy</a> ·
+    <a href="mailto:andrew@abcd.ca">andrew@abcd.ca</a>
+  </footer>
+</div>
+</body>
+</html>
